@@ -9,7 +9,7 @@
   <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 
   <!-- County GeoJSON data -->
-  <script src="travis_county.js?v=4"></script>
+  <script src="travis_county.js"></script>
 
   <style>
     #map {
@@ -73,7 +73,7 @@
 
 
     // 1. Load and parse the CSV
-    Papa.parse("travis_data.csv?v=1", {
+    Papa.parse("travis_data.csv", {
       download: true,
       header: true,
 
